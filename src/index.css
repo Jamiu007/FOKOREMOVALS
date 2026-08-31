@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --color-brand-blue: #1656f5;
+  --color-brand-blue-dark: #0d3fc4;
+  --color-brand-blue-deep: #0a2e8f;
+  --color-brand-navy: #0b1e4f;
+  --color-brand-ink: #10131a;
+  --color-brand-slate: #5b6270;
+  --color-brand-cloud: #f4f6fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-brand-ink);
+  background: #ffffff;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
